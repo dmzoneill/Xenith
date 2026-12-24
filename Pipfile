@@ -5,11 +5,11 @@ name = "pypi"
 
 [packages]
 # Core Framework
-pygobject = ">=3.58.1"
+pygobject = ">=3.58.2"
 
 # Speech-to-Text
 openai-whisper = ">=20250625"
-torch = ">=2.15.0"
+torch = ">=2.16.0"
 torchaudio = ">=2.11.1"
 
 # OpenVINO (Intel NPU/GPU/CPU)
@@ -25,11 +25,11 @@ piper-tts = "*"
 pyttsx3 = ">=2.99"
 
 # LLM APIs (optional cloud fallback)
-openai = ">=3.68.0"
-anthropic = ">=2.20.0"
+openai = ">=3.74.1"
+anthropic = ">=2.23.0"
 
 # Configuration
-pyyaml = ">=6.0.4"
+pyyaml = ">=6.0.5"
 jsonschema = ">=4.26.0"
 
 # Model downloads
